@@ -10,7 +10,7 @@
 #### Bitácora 
 
 
-| Fecha      |      Are                                                |
+| Fecha      |      Descripción                                               |
 |------------|---|
 | 21/09/2016 |Se envió correo a Carlos David Castillo Arbelaéz solicitando reunión para iniciar el proyecto.                                    |
 | 22/09/2016  |   Se recibe correo con propuesta de horario por parte de Carlos David Castillo Arbelaéz.|
