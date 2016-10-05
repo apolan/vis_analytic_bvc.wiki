@@ -1,1 +1,5 @@
-Welcome to the vis_analytic_bvc wiki!
+### Grupo 3
+## Tema:  Visualización datos de mercado BVC 
+
+
+#### Bitacora
