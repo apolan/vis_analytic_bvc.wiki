@@ -1,12 +1,3 @@
-### Grupo 3
-## Tema:  Visualización datos de mercado BVC 
-
-#### Integrantes 
-* _José Ramírez_
-* _Andrés Polanía_
-* _Christian Rodríguez_
-
-
 #### Bitácora 
 
 
