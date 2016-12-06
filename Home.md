@@ -21,3 +21,6 @@
 
 #### Paper
 * URL del paper [Link](https://github.com/apolan/vis_analytic_bvc/blob/master/DocumentoBVC.docx)  
+
+#### Vídeo
+* Video del demo [Link](https://youtu.be/mB6DuKdrcik)  
