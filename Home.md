@@ -11,10 +11,10 @@
 * [Informe proceso](https://github.com/apolan/vis_analytic_bvc/blob/master/Propuesta.pdf)
 
 #### Bitácora 
-* El proceso del proyecto. [Link](https://github.com/apolan/vis_analytic_bvc/blob/master/Propuesta.pdf)
+* El proceso del proyecto. [Link](https://github.com/apolan/vis_analytic_bvc/wiki/Bitacora)
 
 #### Presentación Final
-* Página que contiene la información relacionada a la presentación del proyecto.[Link](https://github.com/apolan/vis_analytic_bvc/blob/master/Propuesta.pdf)
+* Página que contiene la información relacionada a la presentación del proyecto.[Link](https://github.com/apolan/vis_analytic_bvc/wiki/Presentaci%C3%B3n-Final)
 
 #### Demo  
 * Url de la página del demo del proyeto. [Link](https://apolan.github.io/vis_analytic_bvc/)
