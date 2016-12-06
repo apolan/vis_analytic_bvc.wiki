@@ -19,3 +19,5 @@
 #### Demo  
 * Url de la página del demo del proyeto. [Link](https://apolan.github.io/vis_analytic_bvc/)
 
+#### Paper
+* URL del paper [Paper](https://github.com/apolan/vis_analytic_bvc/blob/master/DocumentoBVC.docx)  
